@@ -1,0 +1,19 @@
+Acme Robotics Inc. — Management's Discussion and Analysis (excerpt), FY2025
+
+The increase in revenue during FY2025 was primarily driven by higher unit shipments of our
+flagship AutoPick warehouse robots, as several large e-commerce customers expanded existing
+deployments ahead of the holiday shopping season. This effect was most pronounced in the
+third and fourth quarters, when a single customer's multi-site rollout contributed
+approximately $9 million of incremental quarterly revenue relative to the first half of the
+year. Average selling price per unit was roughly flat year-over-year, so the revenue increase
+was almost entirely volume-driven rather than price-driven.
+
+Gross margin improvement was primarily attributable to lower per-unit costs for lidar sensors
+and motor controllers, both of which benefited from renegotiated multi-year supplier
+contracts signed in late FY2024, as well as improved first-pass manufacturing yield at our
+primary contract manufacturer. We expect these cost benefits to continue into FY2026, though
+at a more moderate pace, as most of the easily achievable savings have now been realized.
+
+We do not expect the customer concentration seen in the second half of FY2025 to recur at
+the same magnitude in FY2026, and have incorporated a more conservative assumption for
+single-customer contribution into our FY2026 guidance.

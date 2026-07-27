@@ -1,0 +1,17 @@
+Acme Robotics Inc. — Notes to the Balance Sheet, FY2025
+
+Total assets as of December 31, FY2025 were $312.5 million, comprised of $96.2 million in
+cash and cash equivalents, $54.8 million in accounts receivable, $61.0 million in inventory,
+and $100.5 million in property, plant, equipment, and other long-term assets.
+
+Total liabilities were $148.9 million, including $72.0 million of long-term debt issued in
+March FY2023 at a fixed 5.25% coupon, maturing in 2028. Current liabilities, primarily
+accounts payable and accrued compensation, were $54.1 million.
+
+Total stockholders' equity was $163.6 million at year end, up from $139.2 million in the
+prior year, reflecting net income for the period partially offset by $6.5 million in share
+repurchases.
+
+The company's credit agreement includes a financial covenant requiring a maximum net
+debt-to-EBITDA ratio of 3.0x, measured quarterly. As of December 31, FY2025, the company's
+net debt-to-EBITDA ratio was 0.6x, well within the required threshold.

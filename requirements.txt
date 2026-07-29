@@ -3,3 +3,8 @@ numpy
 python-dotenv
 matplotlib
 Pillow
+django
+django-ninja
+psycopg[binary]
+pgvector
+pypdf

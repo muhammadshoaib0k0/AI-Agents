@@ -14,6 +14,7 @@ if not GEMINI_API_KEY:
 
 EMBEDDING_MODEL = os.environ.get("GEMINI_EMBEDDING_MODEL", "gemini-embedding-001")
 GENERATION_MODEL = os.environ.get("GEMINI_GENERATION_MODEL", "gemini-flash-latest")
+EMBEDDING_DIMENSIONS = 3072
 
 CHUNK_SIZE = 800
 CHUNK_OVERLAP = 150

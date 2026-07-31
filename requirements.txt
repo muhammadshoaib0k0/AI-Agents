@@ -5,6 +5,7 @@ matplotlib
 Pillow
 django
 django-ninja
+django-cors-headers
 psycopg[binary]
 pgvector
 pypdf

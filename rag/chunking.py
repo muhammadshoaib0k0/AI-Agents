@@ -1,8 +1,16 @@
 from pathlib import Path
+from typing import BinaryIO
+
+from pypdf import PdfReader
 
 
 def load_text_file(path: Path) -> str:
     return Path(path).read_text(encoding="utf-8")
+
+
+def load_pdf_file(file_obj: BinaryIO) -> str:
+    reader = PdfReader(file_obj)
+    return "\n\n".join(page.extract_text() or "" for page in reader.pages)
 
 
 def chunk_text(text: str, chunk_size: int = 800, overlap: int = 150) -> list[str]:
